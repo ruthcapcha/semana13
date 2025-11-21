@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECNOFAST - Servicios Técnicos</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Encabezado principal -->
+  <h1>Bienvenido a TECNOFAST</h1>
+
+  <!-- Subtítulo o sección -->
+  <h2>¿Quiénes Somos?</h2>
+  <p>
+    <b>TECNOFAST</b> es una empresa especializada en soporte técnico y mantenimiento de computadoras. 
+    Nuestro equipo ofrece soluciones rápidas, seguras y garantizadas para todos tus dispositivos. 
+    Confiamos en la tecnología y la calidad del servicio como pilares de nuestro trabajo.
+  </p>
+
+  <!-- Imagen -->
+  <img src="imagen/ruth.png" alt="Logo de TECNOFAST" width="600">
+
+  <!-- Lista de servicios -->
+  <h2>Servicios que Ofrecemos</h2>
+  <ul>
+    <li>Mantenimiento preventivo y correctivo de computadoras</li>
+    <li>Instalación de software y sistemas operativos</li>
+    <li>Reparación de hardware</li>
+    <li>Optimización y limpieza de equipos</li>
+    <li>Asesoría técnica personalizada</li>
+  </ul>
+
+  <!-- Enlace y botones -->
+<p>Visita nuestra tienda recomendada en 
+  <a href="https://www.amazon.com/s?k=tecnologia+computadoras+herramientas+audio+video" target="_blank">
+    Amazon
+  </a> 
+  para encontrar todo lo que necesitas en tecnología, computadoras, herramientas, audio y video.
+</p>
+
+<button onclick="window.open('https://www.amazon.com/s?k=tecnologia+computadoras+herramientas+audio+video', '_blank')">
+  🛒 Ver productos en Amazon
+</button>
+
+
+  <button onclick="alert('¡Gracias por visitar TECNOFAST!')">
+    Haz clic aquí
+  </button>
+
+  <!-- mi video -->
+  <footer>
+    <h2>Presentación en Video</h2>
+    <p>Conoce cómo trabajamos en TECNOFAST:</p>
+     <video src="video/ruth.mp4" controls width="600" height="340"></video>
+
+    
+  </footer>
+  <!-- mi musica -->
+  <h2>Música de Fondo</h2>
+    <p>Puedes reproducir esta música mientras exploras nuestra página:</p>
+    <audio controls preload="metadata">
+      <source src="audio/ruth.mpeg" type="audio/mpeg">
+    </audio>
+
+  <!-- Sección: Formulario de contacto -->
+  <section id="formulario">
+    <h2>Contáctanos</h2>
+    <form action="#" method="post">
+      <label for="nombre">Nombre:</label><br>
+      <input type="text" id="nombre" name="nombre" required><br><br>
+
+      <label for="email">Correo:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="mensaje">Mensaje:</label><br>
+      <textarea id="mensaje" name="mensaje" rows="4" cols="30"></textarea><br><br>
+
+      <input type="submit" value="Enviar">
+    </form>
+  </section>
+
+  <!-- Sección: Tabla de precios -->
+  <section id="tabla">
+    <h2>Servicios y Tarifas</h2>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Servicio</th>
+          <th>Descripción</th>
+          <th>Precio (S/.)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Mantenimiento Preventivo</td>
+          <td>Limpieza interna y optimización del sistema</td>
+          <td>50.00</td>
+        </tr>
+        <tr>
+          <td>Formateo e Instalación</td>
+          <td>Formateo completo e instalación de software</td>
+          <td>80.00</td>
+        </tr>
+        <tr>
+          <td>Reparación de Hardware</td>
+          <td>Cambio de piezas dañadas y diagnóstico</td>
+          <td>Desde 100.00</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Información adicional -->
+  <div id="extra-info">
+    <h2>¿Por qué elegirnos?</h2>
+    <p>
+      En <b>TECNOFAST</b> garantizamos confianza, rapidez y atención personalizada. 
+      Nuestro compromiso es ofrecer soluciones efectivas con la mejor calidad.
+    </p>
+  </div>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>© 2025 TECNOFAST - Soporte Técnico y Mantenimiento de Computadoras</p>
+  </footer>
+
+</body>
+</html>
+
